@@ -53,3 +53,4 @@ minimumReleaseAgeExclude:
   - csgo-sharecode
   - '@akiver/csgo-voice-extractor'
   - electron@45.3.0
+  - yuku
