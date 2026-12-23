@@ -14,21 +14,18 @@ allowBuilds:
 
 catalog:
   node-gyp: 13.1.0
-  vite: npm:@voidzero-dev/vite-plus-core@1.5.1
-  vitest: 5.1.0
+  vite: npm:@voidzero-dev/vite-plus-core@0.0.0-commit.da89641e9ac324e98b1173496235b343632059cc
+  vite-plus: 0.0.0-commit.da89641e9ac324e98b1173496235b343632059cc
 
 overrides:
   node-gyp: 'catalog:'
-  vite: 'catalog:'
-  vitest: 'catalog:'
+  vite@*: 'catalog:'
 
 peerDependencyRules:
   allowAny:
     - vite
-    - vitest
   allowedVersions:
     vite: '*'
-    vitest: '*'
 
 minimumReleaseAgeExclude:
   # ecosystem-ci smoke test: preview builds and freshly pinned toolchain packages
@@ -55,3 +52,5 @@ minimumReleaseAgeExclude:
   - '@akiver/csgo-voice-extractor'
   - electron@45.3.0
   - yuku
+  - tsrs
+  - '@tsrs/*'
